@@ -1,0 +1,36 @@
+Welcome to the Donation Box documentation wiki.
+
+==Description==
+The donation box is an open (design, hardware and software) project in order to create a crowdfunding platform at physical places.
+It uses a touch screen to inform donors users about active projects or causes that request donations.
+Users can then select a project, read the information provided about the project/cause, see how much money is requested and collected and up to what date the crowdfunding is running, if applicable. 
+Then they can choose to donate coins, write their personal details if they wish to and donate.
+At which point a receipt of the donation can be issued from the printer.
+
+==Components==
+===Case===
+More details coming soon...
+
+===Hardware===
+*Power supplies (1x 5V 2A for tablet, 1x 9V 1.5A for thermal printer, 1x 12V for coin acceptor, 1x 5V 2A for Raspberry Pi)
+*Attiny or other Arduino compatible microprocessor
+*Programmable coin acceptor
+*Raspberry Pi (B,B+,2) or other computer running GNU/Linux
+*Thermal printer
+
+===Software===
+*MySQL
+*lighttpd or other web server (Apache)
+*PHP
+*Wordpress
+*Wordpress plug-ins 
+details coming soon
+*Wordpress custom theme for donation box
+*Wordpress custom widgets for donation box
+
+==Bill of materials==
+
+==Set up==
+===Casing===
+===Electronics===
+===Software===
