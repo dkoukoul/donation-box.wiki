@@ -9,7 +9,11 @@ At which point a receipt of the donation can be issued from the printer.
 
 ==Components==
 ===Case===
+The design files needed for the construction of the box can be found in the 'designs' sub-folder.
 More details coming soon...
+
+This is how the right-side panel should look like after it's cut in the CNC: 
+https://raw.githubusercontent.com/wiki/dkoukoul/donation-box/right-side-panel.jpg
 
 ===Hardware===
 *Power supplies (1x 5V 2A for tablet, 1x 9V 1.5A for thermal printer, 1x 12V for coin acceptor, 1x 5V 2A for Raspberry Pi)
