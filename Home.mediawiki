@@ -1,7 +1,7 @@
 Welcome to the Donation Box documentation wiki.
 
 ==Description==
-The donation box is an open (design, hardware and software) project in order to create a crowdfunding platform at physical places.
+The donation box is an open design, open hardware and open software project in order to create a crowdfunding platform at physical places.
 It uses a touch screen to inform donors users about active projects or causes that request donations.
 Users can then select a project, read the information provided about the project/cause, see how much money is requested and collected and up to what date the crowdfunding is running, if applicable. 
 Then they can choose to donate coins, write their personal details if they wish to and donate.
@@ -10,10 +10,8 @@ At which point a receipt of the donation can be issued from the printer.
 ==Components==
 ===Case===
 The design files needed for the construction of the box can be found in the 'designs' sub-folder.
-More details coming soon...
 
-This is how the right-side panel should look like after it's cut in the CNC: 
-https://raw.githubusercontent.com/wiki/dkoukoul/donation-box/right-side-panel.jpg
+The assembly details for the box can be found on the user Manual.
 
 ===Hardware===
 *Power supplies (1x 5V 2A for tablet, 1x 9V 1.5A for thermal printer, 1x 12V for coin acceptor, 1x 5V 2A for Raspberry Pi)
@@ -23,18 +21,12 @@ https://raw.githubusercontent.com/wiki/dkoukoul/donation-box/right-side-panel.jp
 *Thermal printer
 
 ===Software===
+*Python Serial Deamon
+*Python Websocket Server
 *MySQL
 *lighttpd or other web server (Apache)
 *PHP
 *Wordpress
 *Wordpress plug-ins 
-details coming soon
 *Wordpress custom theme for donation box
 *Wordpress custom widgets for donation box
-
-==Bill of materials==
-
-==Set up==
-===Casing===
-===Electronics===
-===Software===
